@@ -54,7 +54,7 @@
 ### Initializing the community
 * Since reputation is required to submit papers and to review them, there needs to be some public keys with initial reputation.
 * Reputation cannot be transferred between accounts and it cannot be purchased for money.
-* We plan to give private keys with an initial amount of reputation to known scholars in various fields as seed reputation.
+* We plan to allocate reputation to public keys of several known scholars in various fields as seed reputation.
 * This seed group can then submit papers and include co-authors public keys who can receive reputation once the paper is reviewed and then go on to review other papers and submit their own.
 
 
